@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bleezy Data Lab — Data & BI Analyst</title>
-  <meta name="description" content="Portfolio of Bleezy Data Lab, an early-career data and BI analyst working in SQL, Excel, and Python.">
+  <meta name="description" content="Portfolio of Bleezy Data Lab, a Business Intelligence analyst working in Power BI, DAX, SQL Server and Excel.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -27,12 +27,12 @@
     <section class="hero wrap">
       <div>
         <h1>Hi, I'm Bleezy Data Lab.</h1>
-        <p class="lede">I turn spreadsheets and queries into decisions people can actually act on. Early-career data analyst, currently building out projects in Excel, SQL, and Python.</p>
+        <p class="lede">I turn raw data into dashboards and decisions people can act on. A Business Intelligence analyst with a database administration background, working in Power BI, DAX, SQL Server and Excel.</p>
         <div class="hero-tags">
-          <span class="tag">Excel</span>
-          <span class="tag">SQL</span>
-          <span class="tag">Python</span>
           <span class="tag">Power BI</span>
+          <span class="tag">DAX</span>
+          <span class="tag">SQL Server</span>
+          <span class="tag">Excel</span>
         </div>
         <div class="cta-row">
           <a class="btn btn-primary" href="projects.html">View my work</a>
@@ -56,33 +56,96 @@
       </div>
     </section>
 
+    <section class="wrap stats-wrap" aria-label="Portfolio at a glance">
+      <dl class="facts">
+        <div class="fact"><dt>End-to-end projects</dt><dd>2</dd></div>
+        <div class="fact"><dt>Retail transactions analysed</dt><dd>1,000</dd></div>
+        <div class="fact"><dt>Custom DAX KPIs</dt><dd>5</dd></div>
+        <div class="fact"><dt>Dashboard walkthrough videos</dt><dd>5</dd></div>
+      </dl>
+    </section>
+
     <section class="section wrap">
       <p class="section-label">Featured work</p>
-      <h2>A couple of things I've built</h2>
-      <div class="card-grid">
-        <article class="card">
-          <div class="card-thumb">
-            <img src="assets/img/stellar-exec.png" alt="Power BI executive dashboard comparing sales performance across three Stellar Mart store branches">
-          </div>
-          <h3>Stellar Mart Sales Comparison Analysis</h3>
-          <p class="mono" style="color: var(--muted);">Power BI · SQL · DAX</p>
-          <p>Interactive dashboard comparing sales performance across three supermarket branches, with custom DAX KPIs and drillthrough pages for branch-level analysis.</p>
-          <div class="card-links">
-            <a href="project-stellar-mart.html">See case study</a>
-          </div>
-        </article>
+      <h2>Two projects, from raw data to recommendations</h2>
 
-        <article class="card">
-          <div class="card-thumb">
-            <img src="assets/evergreen-dashboard.png" alt="Power BI operations dashboard for Evergreen Health Center">
+      <article class="feature">
+        <div class="feature-media">
+          <img src="assets/img/stellar-exec.png" alt="Power BI executive dashboard comparing sales across three Stellar Mart branches">
+        </div>
+        <div class="feature-body">
+          <h3>Stellar Mart Sales Comparison</h3>
+          <p class="feature-stat">+26.1% vs +0.5%</p>
+          <p class="feature-stat-label">Store A and Store B sales growth, February to March</p>
+          <p>Same chain, same products, very different momentum. I cleaned the data, built five custom DAX KPIs and compared three branches in an interactive Power BI report to find out why.</p>
+          <div class="card-tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Excel</span>
           </div>
-          <h3>Evergreen Health Center Operations &amp; Billing Analytics</h3>
-          <p class="mono" style="color: var(--muted);">Power BI · SQL · DAX</p>
-          <p>Three-page Power BI suite for a hospital network, tracking no-shows, billing disputes, and doctor workload, with an AI Insights page for natural-language exploration.</p>
-          <div class="card-links">
-            <a href="project-evergreen.html">See case study</a>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="project-stellar-mart.html">Read the case study</a>
+            <a class="btn btn-secondary" href="project-stellar-mart.html#walkthrough">Watch the walkthrough</a>
           </div>
-        </article>
+        </div>
+      </article>
+
+      <article class="feature is-reversed">
+        <div class="feature-media">
+          <img src="assets/evergreen-dashboard.png" alt="Power BI dashboard for Evergreen Health Center showing operations and billing">
+        </div>
+        <div class="feature-body">
+          <h3>Evergreen Health Center Analytics</h3>
+          <p class="feature-stat">3 dashboard pages</p>
+          <p class="feature-stat-label">Operations, Billing and AI Insights</p>
+          <p>A healthcare provider struggled with no-shows, billing disputes and uneven doctor workloads. I modeled the data and built a Power BI suite that makes each problem visible, including a Q&amp;A visual and a decomposition tree.</p>
+          <div class="card-tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Excel</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="project-evergreen.html">Read the case study</a>
+            <a class="btn btn-secondary" href="project-evergreen.html#walkthrough">Watch the walkthrough</a>
+          </div>
+        </div>
+      </article>
+
+      <p class="more-link"><a href="projects.html">See all projects</a></p>
+    </section>
+
+    <section class="section wrap">
+      <p class="section-label">Background</p>
+      <h2>From managing databases to explaining them</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Junior Database Administrator</h3>
+          <p>Worked on database performance, query optimization, access management, views, stored procedures and maintenance. It taught me how data is stored, processed and accessed.</p>
+        </li>
+        <li>
+          <h3>Business Intelligence Analyst</h3>
+          <p>Extract, transform and visualize data with SQL Server, T-SQL, Power BI, Power Query, Excel and DAX, then turn it into KPIs and dashboards that make complex information easy to understand.</p>
+        </li>
+        <li>
+          <h3>Next</h3>
+          <p>Working with stakeholders to shape reporting solutions, and deepening my data modeling, Power BI and DAX skills through hands-on projects.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Have a data problem to solve?</h2>
+          <p>Get in touch, or grab my resume to see the full picture.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="assets/resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/awonfor-forcham" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-secondary" href="mailto:romanusawonfor@gmail.com">Email me</a>
+        </div>
       </div>
     </section>
   </main>
